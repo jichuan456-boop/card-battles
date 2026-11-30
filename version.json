@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "code": 10,
-  "name": "1.0.10",
-  "minCode": 1,
-  "notes": "优化了手感，更新了召唤动画",
+  "code": 11,
+  "name": "1.0.11",
+  "minCode": 11,
+  "notes": "第二弹卡包上线！\n· 100 张新卡，5 个新系列：星象、霜原、灯会、王陵、深潜\n· 新玩法：同调召唤、接触融合\n· 商店新增两个卡包：星与霜、灯与沙海\n· 7 张旧 UR 加强\n· 额外卡组、墓地有能用的卡时会变绿提示\n新旧版本不能互相联机，请大家一起更新。",
   "url": "https://github.com/jichuan456-boop/card-battles/releases/latest"
 }
